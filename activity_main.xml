@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <WebView
+        android:id="@+id/webview"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabMic"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="20dp"
+        android:contentDescription="Voice Booster" />
+
+    <LinearLayout
+        android:id="@+id/voicePanel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="#FFFFFF"
+        android:elevation="8dp"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Voice Booster"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnMute"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mute" />
+
+            <Button
+                android:id="@+id/btnClosePanel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="Close" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnPresetNormal"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Normal" />
+
+            <Button
+                android:id="@+id/btnPresetLoud"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Loud" />
+
+            <Button
+                android:id="@+id/btnPresetSoft"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Soft" />
+
+            <Button
+                android:id="@+id/btnPresetClear"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Clear" />
+        </LinearLayout>
+
+        <TextView android:id="@+id/lblGain" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Gain" />
+        <SeekBar android:id="@+id/seekGain" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="100" android:progress="50" />
+
+        <TextView android:id="@+id/lblBass" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Bass" />
+        <SeekBar android:id="@+id/seekBass" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="100" android:progress="50" />
+
+        <TextView android:id="@+id/lblTreble" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Treble" />
+        <SeekBar android:id="@+id/seekTreble" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="100" android:progress="50" />
+
+        <TextView android:id="@+id/lblDistortion" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Distortion" />
+        <SeekBar android:id="@+id/seekDistortion" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="100" android:progress="0" />
+
+        <Switch android:id="@+id/switchEcho" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Echo" />
+        <Switch android:id="@+id/switchComp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Compressor" />
+        <Switch android:id="@+id/switchHp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="High-Pass" />
+        <Switch android:id="@+id/switchBottomNav" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Show FAB Button" android:checked="true" />
+    </LinearLayout>
+</RelativeLayout>
